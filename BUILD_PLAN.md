@@ -4,12 +4,16 @@ This document defines the strict build order, constraints, and verification gate
 
 ---
 
-## 0. Before Writing Any Code (Alignment Gate)
+## 0. Before Writing Any Code (Personal Agency Onboarding Gate)
+
+Doonolab AIgency is an open-source **personal AI agency kit**—each person installing it customizes the workspace for their own studio, brand, and projects.
 
 1. Read [`README.md`](./README.md) and [`docs/01`–`05`](./docs/) completely.
-2. Confirm with the Founder:
-   - **Implementation language for `src/`:** TypeScript (Node/Bun + SQLite, matching Control Tower v0.2's target stack) vs. Python (stdlib/uv + SQLite, matching current Control Tower scripts).
-   - **Initial concrete tools** to bind in `capabilities/tools/` (e.g., GitHub CLI, Remotion/HyperFrames, TTS provider, X/LinkedIn scheduler/drafting tools).
+2. Confirm with the Operator / Founder installing this repo:
+   - **Agency profile & focus:** Agency/studio name, primary project mix (SaaS, client work, AI automations/R&D, personal brand), and which Departments/Crew to enable at start.
+   - **Personal brand & video mode:** Active channels (from X, LinkedIn, YouTube, Shorts/Reels, Newsletter/Blog, GitHub/Docs), initial Core Persona tone, and `video_mode` (`faceless` *(default)*, `hybrid`, or `on_camera`).
+   - **Implementation language for `src/`:** TypeScript (Node/Bun + SQLite) vs. Python (stdlib/uv + SQLite).
+   - **Initial concrete tools** to bind in `capabilities/tools/` (e.g., GitHub CLI, Remotion/HyperFrames, TTS provider, social scheduler/drafting tools).
    - **Initial 1–2 active Project Pods** to seed alongside `pod_personal_brand` and `pod_agency_rnd`.
 3. **Never** overwrite or delete existing blueprint docs in `docs/` without explicit instruction; treat them as the living specification.
 

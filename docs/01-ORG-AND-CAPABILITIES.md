@@ -8,7 +8,7 @@
 
 | Role | Runtime Cadence | Responsibilities | Gate Authority |
 | :--- | :--- | :--- | :--- |
-| **Founder (You)** | Decision & Tier-3 Gates | Vision, priority overrides, brand taste, public launches, external spend/publish sign-offs | Final Tier-3 sign-off; overrides on any Attention Item |
+| **Operator / Founder** | Decision & Tier-3 Gates | Vision, priority overrides, brand taste, public launches, external spend/publish sign-offs | Final Tier-3 sign-off; overrides on any Attention Item |
 | **Chief of Staff / COO** | Always-on / Scheduled | Portfolio triage, pod staffing, priority/dormancy enforcement, daily/weekly pulses, Attention Queue batching | Dept Head for **Operations & Intelligence**; escalates cross-pod conflicts to Founder |
 | **Head of Tech & R&D (CTO)** | Gate-triggered (Planning, Architecture, KB/Skill Patch, Audit) | Cross-project technical standards, shared infra, R&D evaluation, tool security | Dept Head for **Product & Engineering** and **AI Lab & Automations** *(can split later via config)* |
 | **Head of Brand & Growth** | Gate-triggered (2x/wk Content Batch, Launches, KB/Skill Patch) | Core Persona fidelity, channel adaptation, Type × Channel balance, anti-slop review | Dept Head for **Brand, Content & Growth** |

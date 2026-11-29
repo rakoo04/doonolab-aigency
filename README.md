@@ -1,6 +1,6 @@
 # Doonolab AIgency — Local-First AI Agency Operating System Blueprint
 
-> **Doonolab AIgency** is an open-source, local-first architecture blueprint for building and running an AI-powered venture studio, multi-project engineering lab, and build-in-public content engine. Designed for solo founders and small technical teams, it combines a declarative **Management → Departments → Teams → Crew → Skills → Tools** capability registry with atomic **SQLite** state, **evidence-first project health**, **Department-Head-gated knowledge ingestion**, and a **channel-tuned, faceless multi-channel content pipeline**.
+> **Doonolab AIgency** is an open-source, local-first **personal AI agency operating system** blueprint. Built for **anyone installing it**—solo founders, indie hackers, creators, and small technical teams—it gives you a customizable **Management → Departments → Teams → Crew → Skills → Tools** registry, atomic **SQLite** state, **evidence-first project health**, **Department-Head-gated knowledge ingestion**, and a **channel-tuned multi-channel content engine** tailored to your own brand and projects.
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 [![Status](https://img.shields.io/badge/Status-Architecture_Blueprint_v1.0-emerald.svg)](./BUILD_PLAN.md)
@@ -90,9 +90,9 @@ Most multi-agent setups break down as soon as you run **multiple simultaneous so
    - Projects scale cleanly across `P0` (Primary), `P1` (Steady), `P2` (Slow Burn/Maintenance), and `RND` (Timeboxed Spikes), with automatic dormancy detection to stop polling stale work.
 4. **Global Raw-Link Knowledge Base (`kb/inbox → kb/library → kb/patches`)**
    - Drop raw links or snippets anywhere; an ingestion pipeline distills and tags them, routing trend hooks to Content, tool candidates to AI Lab, and Skill/Crew upgrades through **mandatory Department Head approval gates**.
-5. **Channel-Tuned, Faceless Build-in-Public Content Engine**
-   - Combines a **Core Brand Persona** with platform-specific adapters for **X, LinkedIn, YouTube (faceless), Short-form Video (Reels/Shorts/TikTok), Newsletter/Blog, and GitHub/Docs**, routed via a **Source Type × Target Channel Matrix**.
-   - Video workflows default to **faceless & voice-optional** formats (programmatic motion graphics, screen demos, captions, optional AI voiceover).
+5. **Channel-Tuned Build-in-Public Content Engine (Faceless-First or On-Cam)**
+   - Combines **your own Core Brand Persona** with platform-specific adapters for **X, LinkedIn, YouTube, Short-form Video (Reels/Shorts/TikTok), Newsletter/Blog, and GitHub/Docs**, routed via a **Source Type × Target Channel Matrix**.
+   - Video workflows support configurable production modes (`faceless | hybrid | on_camera`) and ship **faceless & voice-optional out of the box** (programmatic motion graphics, screen demos, captions, optional AI voiceover) so any builder can publish video without needing a camera or studio mic.
 6. **Evidence-First Health & Persistent Attention Items ("Needs Me")**
    - Health is explicitly `green`, `amber`, `red`, or `unknown` (never silently green when evidence is stale), tagged with `source_type` (`observed | inferred | asserted`) and human-readable reasons.
    - Founder sign-offs use persistent **Attention Items** (`opened → answered | resolved | cancelled | dismissed | snoozed`) grouped into 3 buckets (`decisions`, `releases_spend`, `content`) with first-class owner overrides.
@@ -153,7 +153,7 @@ Each active initiative creates an isolated Project Pod (`projects/active/<id>/`)
 Raw links dropped into `kb/inbox/` are treated as untrusted external input. A distillation pipeline summarizes and tags them into `kb/library/`, then creates structured `kb/patches/` proposals that **must be approved by the owning Department Head** before modifying any Skill, Crew, or Department file.
 
 ### Can the Content Engine produce video without showing my face or voice?
-Yes. Video workflows in Doonolab AIgency default to **faceless, voice-optional production**—generating scripted screen demos, programmatic motion graphics, animated architecture/UI walkthroughs, burnt-in captions, and optional consistent AI voiceovers across YouTube and short-form vertical formats.
+Yes. Video workflows default to **faceless, voice-optional production**—generating scripted screen demos, programmatic motion graphics, animated architecture/UI walkthroughs, burnt-in captions, and optional consistent AI voiceovers across YouTube and short-form vertical formats. Operators who prefer recording on camera can switch `video_mode` in config to `hybrid` or `on_camera` for talking-head scripts and shot lists.
 
 ### How does it prevent stale or silent failures in background routines?
 Project health uses explicit `green`, `amber`, `red`, and `unknown` states backed by `observed | inferred | asserted` evidence timestamps. If fresh evidence is missing beyond a Priority Tier's SLA, health visibly flips to `unknown`, while repeated tool failures trip circuit breakers after two retries and open a single deduplicated Attention Item.

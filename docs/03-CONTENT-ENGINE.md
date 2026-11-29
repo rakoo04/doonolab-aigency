@@ -1,6 +1,6 @@
 # 03 — Dual-Track, Channel-Tuned & Faceless Content Engine
 
-The Content Engine powers **both Personal Brand and Project-specific channels** across **6 platforms**, matching output **by work type and target channel**, while preserving a **faceless & voice-optional** production standard.
+The Content Engine powers **both Personal Brand and Project-specific channels** across **6 platforms**, matching output **by work type and target channel** and configured around each operator's own brand persona and production style (with **faceless & voice-optional** supported out of the box).
 
 ---
 
@@ -35,17 +35,19 @@ Each channel defines its own hook mechanics, pacing, length, formatting, and CTA
 
 ---
 
-## 3. Faceless & Voice-Optional Video Standard
+## 3. Configurable Video Standard (Faceless-First, Voice-Optional, or On-Camera)
 
-Because you prefer **not showing your face or live voice**, all video workflows default to faceless formats:
-- **Primary Visual Modes:**
+Every operator can configure `video_mode` in `brand/persona.md` (or per channel in `brand/channels/`):
+- **`faceless` *(Recommended Zero-Friction Default)*:** No camera or live microphone required:
   1. **Programmatic / Motion-Graphics Video** (HTML/React video rendering, kinetic text, animated architecture/flow diagrams, data charts)
   2. **Clean Screen Demos & UI Walkthroughs** (scripted cursor paths, callouts, zoom/pan highlights)
   3. **B-Roll / Visual Slide Reels** (generated diagrams, stylized screenshots, step-by-step cards)
+- **`hybrid` / `on_camera` *(Optional)*:** Adds talking-head intro/outro hooks, teleprompter scripts, and A-roll/B-roll shot lists alongside screen demos.
 - **Audio Modes (Configurable per Video/Channel):**
   - *Silent + Dynamic Captions + Background Track* (ideal for fast X/Shorts demos)
-  - *Consistent Curated AI Voiceover / Synth Voice* via `capability: tts_voice_optional` (with timed script & pronunciation notes)
-- Every video deliverable outputs a **Production Spec Bundle** (narration/caption script, scene-by-scene visual cues, asset list, and rendered preview or render job manifest) before Founder review.
+  - *Consistent AI Voiceover / Synth Voice* via `capability: tts_voice_optional` (with timed script & pronunciation notes)
+  - *Operator Live Voiceover* (narration script + recording cue sheet)
+- Every video deliverable outputs a **Production Spec Bundle** (narration/caption script, scene-by-scene visual cues, asset list, and rendered preview or render job manifest) before Operator review.
 
 ---
 

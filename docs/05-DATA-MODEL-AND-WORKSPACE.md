@@ -13,7 +13,7 @@
 ## 2. Target Repository Layout (When Built)
 
 ```text
-Doonolab_AIgency/
+<your-agency-root>/               # e.g., doonolab-aigency/
 ├── README.md                     # Blueprint overview (already present)
 ├── BUILD_PLAN.md                 # Phased build plan for Claude Code (already present)
 ├── docs/                         # Architecture blueprint specs (already present)
