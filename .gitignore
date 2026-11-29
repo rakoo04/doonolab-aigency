@@ -1,0 +1,29 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime State & Local DB (when built)
+state/*.db
+state/*.db-wal
+state/*.db-shm
+state/backups/
+kb/inbox/*
+!kb/inbox/.gitkeep
+
+# Build / Dependencies (future TS or Python phases)
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
